@@ -1,0 +1,8 @@
+#API KEY
+
+.env
+include
+lib
+scripts
+share
+pyvenv.cfg
